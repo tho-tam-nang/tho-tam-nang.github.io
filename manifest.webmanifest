@@ -1,0 +1,21 @@
+{
+  "name": "Thỏ Tắm Nắng",
+  "short_name": "Thỏ Tắm Nắng",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#ffe2da",
+  "background_color": "#fbf7f1",
+  "icons": [
+    {
+      "src": "./tho-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./tho-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
